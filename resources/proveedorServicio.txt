@@ -1,0 +1,4 @@
+Carlos Muñoz;12675980-5;45;Av. Vicente Pérez Rosales 3120;Puerto Varas;Los Lagos;+56981234567;carlos.munoz@transporteslagosur.cl;Transportes Lago Sur;transporte;22000
+Marta Soto;10894447-1;52;Calle Bernardo Rodriguez 780;Frutillar;Los Lagos;+56982345678;marta.soto@hotelvistavolcan.cl;Hotel Vista Volcán;alojamiento;60000
+Luis Andrade;16392003-3;38;Av. Errázuriz 6785;Llanquihue;Los Lagos;+56983456789;luis.andrade@busesandrade.cl;Buses Andrade;transporte;28000
+Ana Burgos;13784990-5;47;Camino Antiguo 434;Puerto Montt;Los Lagos;+56984567890;ana.burgos@cabanasdellago.cl;Cabañas del Lago;alojamiento;45000

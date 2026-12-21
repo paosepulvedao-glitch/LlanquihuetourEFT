@@ -1,0 +1,4 @@
+15234567-8;Camino Río Maullín;28-12-2026;4
+8948392-K;Monumentos Colonos Alemanes;24-12-2026;2
+19894890-9;Sendero Laguna La Poza;27-12-2026;6
+19345678-2;Ruta Cerveza Artesanal;30-12-2026;4

@@ -1,0 +1,8 @@
+Lago Todos los Santos;lacustre;25000;4;15;20705716-8
+Vuelta al Lago Llanquihue;lacustre;30000;5;10;15984435-9
+Sendero Laguna La Poza;excursion;18000;3;20;19652343-4
+Camino Río Maullín;excursion;20000;4;12;23984457-2
+Museo Lago Llanquihue;cultural;16000;4;8;18799445-K
+Monumentos Colonos Alemanes;cultural;18000;5;10;16489993-K
+Sabores del Lago;gastronomico;28000;5;6;18335454-5
+Ruta Cerveza Artesanal;gastronomico;32000;4;8;18335454-5

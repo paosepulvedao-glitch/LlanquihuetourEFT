@@ -1,0 +1,6 @@
+María González;15234567-8;34;Av. Vicente Pérez Rosales 450;Puerto Varas;Los Lagos;+56912345678;maria.gonzalez@correo.cl;chilena
+Antonella Reyes;8948392-K;56;Av Errazuriz 313;Puerto Montt;Los Lagos;+56923456789;antonella.reyes@correo.cl;chilena
+Stephanie Smith;19894890-9;28;Los Libertadores 892;Llanquihue;Los Lagos;+56934567890;stephanie.smith@correo.com;estadounidense
+Hans Roger;19345678-2;45;Calle San Bernardo 9066;Frutillar;Los Lagos;+56945678901;hans.roger@correo.de;alemana
+Apolo Harrington;10456930-5;40;Av Santa Gloria 380;La Serena;Coquimbo;+56956789012;apolo.harrington@correo.ru;ruso
+Liu Kang;24werw458-0;36;Valle Fresno 4522;Antofagasta;Antofagasta;+56967890123;liu.kang@correo.cn;chino

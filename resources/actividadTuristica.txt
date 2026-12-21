@@ -1,0 +1,8 @@
+Lago Todos los Santos;lacustre
+Vuelta al Lago Llanquihue;lacustre
+Sendero Laguna La Poza;excursion
+Camino Río Maullín;excursion
+Museo Lago Llanquihue;cultural
+Monumentos colonos alemanes;cultural
+Sabores del Lago;gastronomico
+Ruta Cerveza Artesanal;gastronomico

@@ -1,0 +1,7 @@
+Pedro Alvarado;20705716-8;25;Av. Vicente Pérez Rosales 580;Puerto Varas;Los Lagos;+56971234567;pedro.alvarado@llanquihuetour.cl;español e inglés;lacustre
+Sofía Vera;19652343-4;31;Calle Los Alerces 715;Llanquihue;Los Lagos;+56972345678;sofia.vera@llanquihuetour.cl;español, inglés y alemán;excursion
+Juan Paredes;18335454-5;29;Av. Errázuriz 2550;Llanquihue;Los Lagos;+56973456789;juan.paredes@llanquihuetour.cl;español y frances;gastronomico
+Camila Contreras;18799445-K;33;Calle los Santos 389;Llanquihue;Los Lagos;+56974567890;camila.contreras@llanquihuetour.cl;español, aleman y chino;cultural
+Rodrigo Santos;15984435-9;38;Av. Rosario Norte 451;Puerto Montt;Los Lagos;+56975678901;rodrigo.santos@llanquihuetour.cl;español y portugues;lacustre
+Emilia Strohva;23984457-2;27;Calle San Cristobal 3782;Frutillar;Los Lagos;+56976789012;emilia.strohva@llanquihuetour.cl;español y ruso;excursion
+David Romero;16489993-K;41;Calle Miranda 3553;Llanquihue;Los Lagos;+56977890123;david.romero@llanquihuetour.cl;español, ingles, chino y aleman;cultural
