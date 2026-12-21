@@ -63,7 +63,7 @@ El código está organizado en los paquetes model, interfaces, data, util y ui.
 1. Clona el repositorio desde GitHub:
 
 ```bash
-git clone https://github.com/paosepulvedao-glitch/LlanquihueTourApp.git
+git clone https://github.com/paosepulvedao-glitch/LlanquihuetourEFT.git
 ```
 
 2. Abre el proyecto en IntelliJ IDEA.
@@ -75,7 +75,7 @@ git clone https://github.com/paosepulvedao-glitch/LlanquihueTourApp.git
 
 ---
 
-**Repositorio GitHub:** https://github.com/paosepulvedao-glitch/LlanquihueTourApp
+**Repositorio GitHub:** https://github.com/paosepulvedao-glitch/LlanquihuetourEFT
 **Fecha de entrega:** \[20/12/2026]
 
 ---
